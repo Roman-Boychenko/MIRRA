@@ -1,0 +1,13 @@
+agent/
+  core/
+    data_fetcher.py      # сбор данных с MOEX ISS, ЦБ, yfinance
+    context_builder.py   # расчёт индикаторов, текстовый контекст
+    risk_gate.py         # детерминированная проверка
+    execution.py         # эмулятор тестового контура
+    memory.py            # BM25/FAISS хранилище опыта
+  brain/
+    llm_service.py       # загрузка модели, fallback
+    pipelines.py         # LangChain цепочки
+  main.py                # event loop агента
+  config.yaml            # настройки и лимиты
+  requirements.txt

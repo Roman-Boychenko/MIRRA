@@ -1,0 +1,10 @@
+# requirements.txt
+aiohttp
+yfinance
+pandas
+numpy
+ta
+scikit-learn
+transformers
+torch
+pyyaml
